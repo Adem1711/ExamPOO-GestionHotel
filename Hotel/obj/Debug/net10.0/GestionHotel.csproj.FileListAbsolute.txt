@@ -1,0 +1,29 @@
+C:\Users\ALI-M\Desktop\Info IETC\MonProjet\Hotel\bin\Debug\net10.0\GestionHotel.deps.json
+C:\Users\ALI-M\Desktop\Info IETC\MonProjet\Hotel\bin\Debug\net10.0\GestionHotel.dll
+C:\Users\ALI-M\Desktop\Info IETC\MonProjet\Hotel\bin\Debug\net10.0\GestionHotel.pdb
+C:\Users\ALI-M\Desktop\Info IETC\MonProjet\Hotel\obj\Debug\net10.0\GestionHotel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ALI-M\Desktop\Info IETC\MonProjet\Hotel\obj\Debug\net10.0\GestionHotel.AssemblyInfoInputs.cache
+C:\Users\ALI-M\Desktop\Info IETC\MonProjet\Hotel\obj\Debug\net10.0\GestionHotel.AssemblyInfo.cs
+C:\Users\ALI-M\Desktop\Info IETC\MonProjet\Hotel\obj\Debug\net10.0\GestionHotel.csproj.CoreCompileInputs.cache
+C:\Users\ALI-M\Desktop\Info IETC\MonProjet\Hotel\obj\Debug\net10.0\GestionHotel.dll
+C:\Users\ALI-M\Desktop\Info IETC\MonProjet\Hotel\obj\Debug\net10.0\refint\GestionHotel.dll
+C:\Users\ALI-M\Desktop\Info IETC\MonProjet\Hotel\obj\Debug\net10.0\GestionHotel.pdb
+C:\Users\ALI-M\Desktop\Info IETC\MonProjet\Hotel\obj\Debug\net10.0\ref\GestionHotel.dll
+C:\Users\ALI-M\Desktop\Info IETC\MonProjet\Hotel\obj\Debug\net10.0\GestionHotel.sourcelink.json
+C:\Users\ALI-M\Desktop\Info IETC\MonProjet\Hotel\bin\Debug\net10.0\GestionHotel.exe
+C:\Users\ALI-M\Desktop\Info IETC\MonProjet\Hotel\bin\Debug\net10.0\GestionHotel.runtimeconfig.json
+C:\Users\ALI-M\Desktop\Info IETC\MonProjet\Hotel\obj\Debug\net10.0\GestionHotel.genruntimeconfig.cache
+C:\Users\ALI-M\Desktop\ExamPOO\Hotel\bin\Debug\net10.0\GestionHotel.exe
+C:\Users\ALI-M\Desktop\ExamPOO\Hotel\bin\Debug\net10.0\GestionHotel.deps.json
+C:\Users\ALI-M\Desktop\ExamPOO\Hotel\bin\Debug\net10.0\GestionHotel.runtimeconfig.json
+C:\Users\ALI-M\Desktop\ExamPOO\Hotel\bin\Debug\net10.0\GestionHotel.dll
+C:\Users\ALI-M\Desktop\ExamPOO\Hotel\bin\Debug\net10.0\GestionHotel.pdb
+C:\Users\ALI-M\Desktop\ExamPOO\Hotel\obj\Debug\net10.0\GestionHotel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ALI-M\Desktop\ExamPOO\Hotel\obj\Debug\net10.0\GestionHotel.AssemblyInfoInputs.cache
+C:\Users\ALI-M\Desktop\ExamPOO\Hotel\obj\Debug\net10.0\GestionHotel.AssemblyInfo.cs
+C:\Users\ALI-M\Desktop\ExamPOO\Hotel\obj\Debug\net10.0\GestionHotel.csproj.CoreCompileInputs.cache
+C:\Users\ALI-M\Desktop\ExamPOO\Hotel\obj\Debug\net10.0\GestionHotel.dll
+C:\Users\ALI-M\Desktop\ExamPOO\Hotel\obj\Debug\net10.0\refint\GestionHotel.dll
+C:\Users\ALI-M\Desktop\ExamPOO\Hotel\obj\Debug\net10.0\GestionHotel.pdb
+C:\Users\ALI-M\Desktop\ExamPOO\Hotel\obj\Debug\net10.0\GestionHotel.genruntimeconfig.cache
+C:\Users\ALI-M\Desktop\ExamPOO\Hotel\obj\Debug\net10.0\ref\GestionHotel.dll
